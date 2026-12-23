@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Aryan! 👋
 
-<!--
-**aryanbhardwaj755/aryanbhardwaj755** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Developer | Python | Web Development | Cybersecurity
 
-Here are some ideas to get you started:
+I'm a student developer passionate about technology, programming, and building useful projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm Learning
+- HTML, CSS & JavaScript
+- Python Programming
+- Cybersecurity & Ethical Hacking
+- AI Tools and Technologies
+
+### My Goals
+- Build real-world projects
+- Improve problem-solving skills
+- Explore cybersecurity
+- Learn and grow with AI
+
+### My Projects
+- [Expense Tracker](https://aryanbhardwaj755.github.io/expense-tracker/)
+
+### My Philosophy
+"Learn something new. Build something useful. Improve every day."
+
